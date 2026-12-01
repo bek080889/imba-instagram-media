@@ -7,17 +7,20 @@
 - Thu: Portfolio / craft carousel (no client footage unless provided & approved)
 - Fri: Behind the scenes OR soft offer (direct offer max 1-2 per month)
 
-## Brand (applies to EVERY style)
-- Logo: brand/logo_white.svg on dark backgrounds, brand/logo_dark.svg on light backgrounds. Inline the SVG top-left on every slide, ~70-80px tall. Never redraw, recolor (except dark/white) or distort it.
-- Brand blue from the logo: #0C8ED8 (use as the main accent in every style).
-- Modern effects are expected in every style: soft gradients, blurred color orbs (filter: blur), glassmorphism cards (backdrop-filter: blur + translucent fill + 1px light border), gradient text on key words. Keep text crisp and readable; effects support, never distract.
+## Brand (applies to EVERY post)
+- Logo: brand/logo_white.svg on dark backgrounds, brand/logo_dark.svg on light. Top-left on every slide (~72px tall). Never redraw, recolor (except dark/white) or distort it.
+- Brand blue #0C8ED8 appears somewhere in every post (accent, rule, highlight or orb).
+- Effects (gradients, blurred orbs, glass cards) must stay SUBTLE and muted — the owner rejected bright/neon gradients. Low opacity (≈.1–.25 on dark, pastel on light), never saturated rainbow.
 
-## Design styles (rotate weekly 1→2→3→4→5→1, next after the most recently logged style; logo top-left + slide counter bottom-left)
-1. Cinematic Dark — bg #0d0c0b, off-white #efe8dc, amber #e9a23b, Inter Display + Cardo italic, timecodes, Premiere-like timeline, crop corners. Template: tools/template_style01_cinematic_dark.html
-2. Editorial Light — cream bg #f3eee6, ink #141210, oxblood accent #7a2e2a, large Cardo serif headlines, thin rules, magazine layout, generous whitespace.
-3. Film Frame — letterboxed 2.39:1 frames as hero blocks, film-strip edges, minimal text, monochrome + teal accent #3f9a9a. Abstract gradients until real stills exist (stills will be in /footage if provided).
-4. Bold Grid — off-black #111 / bone #ece6da, huge numerals (Anton or Archivo Black), modular grid, one bright accent (#e9a23b or #4a5fd1), checklists and numbered tips.
-5. Glass (reference look, approved by owner) — near-black #05080d, blue #0C8ED8 + violet #5b3df5 blurred orbs, glass cards, Inter Display headlines with Cardo italic gradient words, gradient CTA pill. Builder: tools/build_style05_glass.py
+## Style library — tools/themes.py (10 themes)
+midnight_glass · frost_light · editorial_cream · cinema_amber · deep_blue · film_noir · blueprint · warm_sand · mono_minimal · dusk
+- EVERY POST gets a different theme from the previous post (never the same theme twice in a row, and never the same theme twice in one week). Rotate through the whole library; prefer the themes used least recently (see log.md).
+- Match theme to topic when it helps (e.g. color topics → frost_light/editorial_cream, process/BTS → blueprint/cinema_amber, bold statements → film_noir/deep_blue/mono_minimal, emotional/storytelling → warm_sand/dusk/editorial_cream).
+- Also vary layout inside the theme: cover headline sizes, list vs grid vs single statement, visual blocks.
+- Render: write post content as a Python module like tools/content_week1.py (POSTS dict of functions returning (title, [slide(i,N,section,inner_html)...], caption, alts)), then
+  python3 tools/render_themed.py <content_module.py> <post_key> <theme> <out_dir>  → prints slide count
+  python3 tools/render.py <out_dir>/slides.html <out_dir> <count>
+  Or call themes.render_html(theme, section, [inner_html,...]) directly.
 
 ## Topic plan (take topics in order; skip any already in log.md)
 - Week 1: "You shoot. We edit." intro · Raw vs graded — why natural skin tones matter · Why your highlight's first 10 seconds matter · How a highlight is built (craft) · How we organize 8 hours of footage (BTS)
