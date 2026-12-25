@@ -25,6 +25,6 @@ midnight_glass · frost_light · editorial_cream · cinema_amber · deep_blue ·
 ## Topic plan (take topics in order; skip any already in log.md)
 - Week 1: "You shoot. We edit." intro · Raw vs graded — why natural skin tones matter · Why your highlight's first 10 seconds matter · How a highlight is built (craft) · How we organize 8 hours of footage (BTS)
 - Week 2: 5 moments we never cut from a Jewish wedding · How to make a Bar Mitzvah highlight more dynamic · Wedding season backlog: 4 signs you need help · Teaser vs highlight vs full film · Editor POV: you just got 8 hours of footage
-- Week 3: 3 color mistakes that ruin skin tones · Timeline to final: what an editor actually does · In-house editor vs outsourcing · The Chuppah sequence: building tension · How a highlight is built in 10 steps
+- Week 3: 3 color mistakes that ruin skin tones · Timeline to final: what an editor actually does · In-house editor vs outsourcing · The Chuppah sequence: building tension · Speeches: turning a 10-minute toast into 40 seconds
 - Week 4: 3 shots every filmmaker should capture for the editor · Music sync: cutting on emotion, not just the beat · "Your footage. Our edit." white-label partnership · Bat Mitzvah: slow open to full energy · Direct offer: send us your next project
 - After that: new topics, same pillar balance (40% portfolio/craft, 20% educational, 15% BTS, 15% business, 10% offer).
